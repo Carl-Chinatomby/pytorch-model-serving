@@ -1,0 +1,5 @@
+name: bert
+model_name: nlptown/bert-base-multilingual-uncased-sentiment
+device: cpu
+params:
+  max_length: 512

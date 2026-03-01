@@ -1,0 +1,12 @@
+defaults:
+  - model: resnet
+  - serving: gradio
+  - environment: local
+  - _self_
+
+profiling:
+  enabled: false
+  log_shapes: true
+  log_dtypes: false
+  target_layers: []
+  use_torch_profiler: false

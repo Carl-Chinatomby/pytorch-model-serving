@@ -1,0 +1,7 @@
+name: gpt2
+model_name: gpt2
+device: cpu
+params:
+  max_new_tokens: 100
+  temperature: 0.7
+  top_k: 50

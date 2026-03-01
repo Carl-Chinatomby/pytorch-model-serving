@@ -1,0 +1,6 @@
+name: resnet
+model_name: resnet50
+device: cpu
+params:
+  top_k: 5
+  weights: IMAGENET1K_V2

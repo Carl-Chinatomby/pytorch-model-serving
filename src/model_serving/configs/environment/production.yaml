@@ -1,0 +1,4 @@
+name: production
+log_level: WARNING
+cache_dir: "/opt/models/cache"
+enable_profiling: false

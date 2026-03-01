@@ -1,0 +1,4 @@
+name: local
+log_level: INFO
+cache_dir: "~/.cache/pytorch-model-serving"
+enable_profiling: false
